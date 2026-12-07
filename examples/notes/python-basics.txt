@@ -1,0 +1,9 @@
+Python Basics
+
+Python is a high level programming language known for readable syntax. Variables are created by assignment, and Python infers the type automatically.
+
+Lists are ordered collections written with square brackets. Dictionaries store key and value pairs and are written with curly braces.
+
+A function is defined with the def keyword. Functions help reuse code and keep programs organized. Indentation defines code blocks in Python instead of braces.
+
+Python supports object oriented programming with classes. A class bundles data and methods together, and objects are instances of a class.
