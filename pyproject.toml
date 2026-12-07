@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notes-knowledge-base"
+version = "1.0.0"
+description = "Ask questions over your own notes and documents, with cited answers. Zero-dependency TF-IDF retrieval in pure Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+nkb = "notes_kb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
